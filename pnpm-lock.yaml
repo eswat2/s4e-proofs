@@ -10,7 +10,7 @@ importers:
     devDependencies:
       '@sveltejs/vite-plugin-svelte':
         specifier: 7.3.3
-        version: 7.3.3(svelte@5.60.0)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1))
+        version: 7.3.3(svelte@5.60.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1))
       bumpp:
         specifier: 12.3.0
         version: 12.3.0
@@ -25,13 +25,13 @@ importers:
         version: 3.10.2
       prettier-plugin-svelte:
         specifier: 4.2.0
-        version: 4.2.0(prettier@3.10.2)(svelte@5.60.0)
+        version: 4.2.0(prettier@3.10.2)(svelte@5.60.1)
       rangetouch:
         specifier: 2.0.1
         version: 2.0.1
       svelte:
-        specifier: 5.60.0
-        version: 5.60.0
+        specifier: 5.60.1
+        version: 5.60.1
       vite:
         specifier: 8.4.1
         version: 8.4.1(jiti@2.7.0)(yaml@2.9.1)
@@ -755,8 +755,8 @@ packages:
     resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
     engines: {node: '>=6.0.0'}
 
-  svelte@5.60.0:
-    resolution: {integrity: sha512-bDTfmx+ShVS/q+spRLZ5DEHGzdOivIMlWzapnDO/SonFmL5QhRPhs6E/RsnkIyjLYwFCctXlre0uFLFUQGoKmQ==}
+  svelte@5.60.1:
+    resolution: {integrity: sha512-wQ9xYVUpR7d0tsFkpX1CZ+FlHGA9JItXDjtx2aJwnrVbav5RyGciZuN+RsdKSMrRnUIVRUH7X83sqYBW/yFZJQ==}
     engines: {node: '>=18'}
 
   tinyexec@1.4.0:
@@ -1163,10 +1163,10 @@ snapshots:
     dependencies:
       acorn: 8.19.0
 
-  '@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.60.0)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1))':
+  '@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.60.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       obug: 3.0.0
-      svelte: 5.60.0
+      svelte: 5.60.1
       vite: 8.4.1(jiti@2.7.0)(yaml@2.9.1)
       vitefu: 1.1.4(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1))
 
@@ -1435,10 +1435,10 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.3.0
 
-  prettier-plugin-svelte@4.2.0(prettier@3.10.2)(svelte@5.60.0):
+  prettier-plugin-svelte@4.2.0(prettier@3.10.2)(svelte@5.60.1):
     dependencies:
       prettier: 3.10.2
-      svelte: 5.60.0
+      svelte: 5.60.1
 
   prettier@3.10.2: {}
 
@@ -1476,7 +1476,7 @@ snapshots:
 
   source-map-js@1.3.0: {}
 
-  svelte@5.60.0:
+  svelte@5.60.1:
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@jridgewell/sourcemap-codec': 1.6.0
