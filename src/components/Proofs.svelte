@@ -2,7 +2,7 @@
   import Toggle from './Toggle.svelte';
   import { navy } from '../utils';
 
-  export let size = undefined;
+  let { size = undefined } = $props();
 
   // NOTE:  this is loaded on the toplevel page... [ see index.html ]
   const Keys = window.protoIkons.icons.filter(key => key !== 'slug');

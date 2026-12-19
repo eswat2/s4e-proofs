@@ -2,12 +2,25 @@
   import { onMount } from 'svelte';
   import RangeTouch from 'rangetouch';
 
-  export let min = 0;
-  export let max = 100;
-  export let step = 1;
-  export let value = 0;
-  export let width = 100;
-  export let tag = '';
+  /**
+   * @typedef {Object} Props
+   * @property {number} [min]
+   * @property {number} [max]
+   * @property {number} [step]
+   * @property {number} [value]
+   * @property {number} [width]
+   * @property {string} [tag]
+   */
+
+  /** @type {Props} */
+  let {
+    min = 0,
+    max = 100,
+    step = 1,
+    value = $bindable(0),
+    width = 100,
+    tag = '',
+  } = $props();
 
   let range = undefined;
 
