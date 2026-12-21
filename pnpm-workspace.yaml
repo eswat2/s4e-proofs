@@ -9,3 +9,4 @@ allowBuilds:
 
 minimumReleaseAgeExclude:
   - svelte@5.63.0
+  - vite@8.4.5
