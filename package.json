@@ -21,7 +21,7 @@
     "open": "open https://s4e-proofs.vercel.app"
   },
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "7.3.3",
+    "@sveltejs/vite-plugin-svelte": "7.4.0",
     "bumpp": "12.3.0",
     "cspell": "10.7.0",
     "only-allow": "1.2.2",
